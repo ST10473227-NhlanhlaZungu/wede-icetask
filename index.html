@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Destinations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🌍 Amazing Travel Destinations</h1>
+        <p>Discover the world's most beautiful places</p>
+    </header>
+
+    <main>
+        <section class="accordion-section">
+            <h2>Popular Destinations</h2>
+            
+            <div class="accordion">
+                <!-- Paris Accordion -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>🇫🇷 Paris, France</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="destination-info">
+                            <h3>The City of Light</h3>
+                            <p>Paris, France's capital, is a major European city and a global center for art, fashion, gastronomy and culture. Its picturesque 19th-century cityscape is crisscrossed by wide boulevards and the River Seine.</p>
+                            <div class="gallery">
+                                <img src="https://images.unsplash.com/photo-1502602898536-47ad22581b52?w=400" alt="Eiffel Tower" class="thumbnail" data-full="https://images.unsplash.com/photo-1502602898536-47ad22581b52?w=1200" data-caption="Eiffel Tower - Iconic symbol of Paris">
+                                <img src="https://images.unsplash.com/photo-1505765050516-f72dcac9c60e?w=400" alt="Louvre Museum" class="thumbnail" data-full="https://images.unsplash.com/photo-1505765050516-f72dcac9c60e?w=1200" data-caption="Louvre Museum - World's largest art museum">
+                                <img src="https://images.unsplash.com/photo-1431274172761-fca41d930114?w=400" alt="Arc de Triomphe" class="thumbnail" data-full="https://images.unsplash.com/photo-1431274172761-fca41d930114?w=1200" data-caption="Arc de Triomphe - Historic monument">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tokyo Accordion -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>🇯🇵 Tokyo, Japan</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="destination-info">
+                            <h3>The Modern Metropolis</h3>
+                            <p>Tokyo, Japan's busy capital, mixes the ultramodern and the traditional, from neon-lit skyscrapers to historic temples. The opulent Meiji Shinto Shrine is known for its towering gate and surrounding woods.</p>
+                            <div class="gallery">
+                                <img src="https://images.unsplash.com/photo-1540959733332-0dfa2c3d2d54?w=400" alt="Shibuya Crossing" class="thumbnail" data-full="https://images.unsplash.com/photo-1540959733332-0dfa2c3d2d54?w=1200" data-caption="Shibuya Crossing - World's busiest pedestrian crossing">
+                                <img src="https://images.unsplash.com/photo-1545569341-9d5dd60e32b9?w=400" alt="Tokyo Tower" class="thumbnail" data-full="https://images.unsplash.com/photo-1545569341-9d5dd60e32b9?w=1200" data-caption="Tokyo Tower - Communications and observation tower">
+                                <img src="https://images.unsplash.com/photo-1578645510447-e68c4bce5c73?w=400" alt="Sensoji Temple" class="thumbnail" data-full="https://images.unsplash.com/photo-1578645510447-e68c4bce5c73?w=1200" data-caption="Sensoji Temple - Tokyo's oldest temple">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cape Town Accordion -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>🇿🇦 Cape Town, South Africa</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="destination-info">
+                            <h3>The Mother City</h3>
+                            <p>Cape Town is a port city on South Africa's southwest coast, on a peninsula beneath the imposing Table Mountain. Slowly rotating cable cars climb to the mountain's flat top, from which there are sweeping views of the city.</p>
+                            <div class="gallery">
+                                <img src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=400" alt="Table Mountain" class="thumbnail" data-full="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=1200" data-caption="Table Mountain - Iconic flat-topped mountain">
+                                <img src="https://images.unsplash.com/photo-1598940603846-4b18a3d4ea4f?w=400" alt="Cape Point" class="thumbnail" data-full="https://images.unsplash.com/photo-1598940603846-4b18a3d4ea4f?w=1200" data-caption="Cape Point - Dramatic coastal scenery">
+                                <img src="https://images.unsplash.com/photo-1576013551620-2d48bd58c6aa?w=400" alt="Bo-Kaap" class="thumbnail" data-full="https://images.unsplash.com/photo-1576013551620-2d48bd58c6aa?w=1200" data-caption="Bo-Kaap - Colorful historic neighborhood">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="close-btn">&times;</span>
+            <img id="lightbox-img" src="" alt="">
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
